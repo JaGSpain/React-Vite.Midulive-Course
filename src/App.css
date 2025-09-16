@@ -40,10 +40,18 @@ gap: 12px;
     font-size: 0.8rem;
     cursor: pointer;
     border: none;
+    transition: .3s ease;
+}
+
+.is-following{
+    border: 1px solid red;
 }
 
 .tw-followCard-button:hover{
     background-color: #09f;
     color:#fff;
-    transition: background-color 0.2s ease-in-out;
+}
+
+.tw-followCard-button.is-following:hover{
+    background-color: red;
 }

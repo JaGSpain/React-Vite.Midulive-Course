@@ -2,22 +2,17 @@ import { TwitterFollowCard } from "./TwitterFollowCard";
 import "./App.css";
 
 
-const jag={
-   userName:"jag",
-   name:"Jorge Angel"
-}
-
 export function App() {
    return (
       <section className="App">
-         <TwitterFollowCard isFollowing userName="midudev" >
+         <TwitterFollowCard userName="midudev" >
             Miguel Angel Buena
 
          </TwitterFollowCard>
-         <TwitterFollowCard isFollowing={false} userName="goncy">
+         <TwitterFollowCard  userName="goncy">
             Pablo
          </TwitterFollowCard>
-         <TwitterFollowCard isFollowing userName="vxnder">
+         <TwitterFollowCard userName="vxnder">
             Alejandro
          </TwitterFollowCard>
         
