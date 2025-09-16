@@ -1,36 +1,36 @@
 .tw-followCard {
-display: flex;
-align-items: center;
-justify-content: space-between;
-color: #fff;
-font-size: 0.8rem;
-gap: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+    font-size: 0.8rem;
+    gap: 12px;
 }
 
 
-.tw-followCard-header{
+.tw-followCard-header {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-.tw-followCard-info{
+.tw-followCard-info {
     display: flex;
     flex-direction: column;
 }
 
-.tw-followCard-infoUserName{
+.tw-followCard-infoUserName {
     font-weight: 700;
     opacity: 0.7;
 }
 
-.tw-followCard-avatar{
+.tw-followCard-avatar {
     width: 50px;
     height: 50px;
     border-radius: 100px;
 }
 
-.tw-followCard-button{
+.tw-followCard-button {
     margin-left: auto;
     background-color: #fff;
     color: #000;
@@ -43,15 +43,36 @@ gap: 12px;
     transition: .3s ease;
 }
 
-.is-following{
+.is-following {
+    border: 2px solid #bbb;
+    background-color: transparent;
+    color: #fff;
+    width: 140px;
+
+
+}
+
+.tw-followCard-button:hover {
+    background-color: #09f;
+    color: #fff;
+}
+
+.tw-followCard-button.is-following:hover {
+    opacity: 0.25;
+    background-color: rgba(255, 0, 0, 0.15);
+    color: red;
     border: 1px solid red;
 }
 
-.tw-followCard-button:hover{
-    background-color: #09f;
-    color:#fff;
+
+.tw-followCard-button.is-following:hover .tw-followCard-text {
+    display: none;
 }
 
-.tw-followCard-button.is-following:hover{
-    background-color: red;
+.tw-followCard-button.is-following:hover .tw-followCard-stopFollow {
+    display: inline;
+}
+
+.tw-followCard-stopFollow {
+    display: none;
 }
