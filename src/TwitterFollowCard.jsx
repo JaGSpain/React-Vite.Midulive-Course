@@ -1,13 +1,11 @@
 import { useState } from 'react';
 
-export function TwitterFollowCard({ userName = 'unknown', children }) {
+export function TwitterFollowCard({ userName = 'unknown', children,initialIsFollowing }) {
 
-    const [isFollowing, setIsFollowing] = useState(false);
 
+    const [isFollowing, setIsFollowing] = useState(initialIsFollowing);
 
     const text = isFollowing ? 'Siguiendo' : 'Seguir';
-
-    const visibility = isFollowing ? 'visible' : 'hidden';
 
     const buttonClassName = isFollowing
         ? 'tw-followCard-button is-following'
