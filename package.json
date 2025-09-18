@@ -1,27 +1,24 @@
 {
-  "name": "01-TwitterFollowingCardComp",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
+  "name": "react-course.midulive",
+  "version": "1.0.0",
+  "description": "Repositorio de práctica y apuntes del curso de **React.js** impartido por [Midudev](https://www.twitch.tv/midudev).   YouTube: -https://www.youtube.com/watch?v=7iobxzd_2wY&ab_channel=midulive Aquí encontrarás ejercicios, proyectos y ejemplos vistos durante las clases en vivo.",
+  "main": "index.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "dev:01": "cd 01-TwitterFollowingCard && npm run dev",
+    "dev:02": "cd 02-AnotherProject && npm run dev",
+    "build:01": "cd 01-TwitterFollowingCard && npm run build",
+    "build:02": "cd 02-AnotherProject && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "dependencies": {
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JaGSpain/React-Vite.Midulive.git"
   },
-  "devDependencies": {
-    "@eslint/js": "^9.33.0",
-    "@types/react": "^19.1.10",
-    "@types/react-dom": "^19.1.7",
-    "@vitejs/plugin-react-swc": "^4.0.0",
-    "eslint": "^9.33.0",
-    "eslint-plugin-react-hooks": "^5.2.0",
-    "eslint-plugin-react-refresh": "^0.4.20",
-    "globals": "^16.3.0",
-    "vite": "^7.1.2"
-  }
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JaGSpain/React-Vite.Midulive/issues"
+  },
+  "homepage": "https://github.com/JaGSpain/React-Vite.Midulive#readme"
 }
